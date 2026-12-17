@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: pyngo
-  version: "2.5.0"
+  version: "2.6.0"
   python_min: "3.12"
 
 package:
@@ -12,10 +12,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyngo/pyngo-${{ version }}.tar.gz
-  sha256: 6743c522744595cdbb88b1ab8597c9ba89a95a5f9b44b6dfe24243d1102126ba
+  sha256: cd4fc00e3e593be6e7a30c42ac73a8c945d231dd61051862f61c29bab721cb6d
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
@@ -26,8 +26,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - typing_extensions >=4.15.0,<4.18.0
-    - pydantic >=2.12,<2.14.0
+    - typing_extensions >=4.16.0,<4.18.0
+    - pydantic >=2.14.4,<2.16.0
     - django >=3.2.0,<6.2.0
 
 tests:
